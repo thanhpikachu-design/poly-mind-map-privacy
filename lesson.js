@@ -65,12 +65,12 @@ next.onclick = () => {
 course.onchange = reset;
 function gallery() {
   const gallery = byId('gallery');gallery.replaceChildren();
-  const labels = ['daily_lesson','pictures','match_pairs','spelling','nav_mindmap','word_of_the_day_title','mistakes','theme_dark'];
+  const labels = ['daily_lesson','nav_mindmap','drill_build','drill_sprint','nav_progress','all_20_translations_title','my_words_tab','theme_dark'];
   labels.forEach((label,i) => {
     const link=document.createElement('a'), image=new Image(675,1200), title=document.createElement('strong');
     link.href = `assets/screens/screen_0${i+1}.webp`;
     image.loading = 'lazy'; image.alt = ''; image.src = link.href;
-    title.textContent = i===5 ? 'English ↔ Tiếng Việt' : strings()[label];
+    title.textContent = strings()[label];
     link.append(image, title); gallery.append(link);
   });
 }

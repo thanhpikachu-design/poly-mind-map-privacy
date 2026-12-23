@@ -7,7 +7,7 @@ const locales = {
     "language": "App Interface Language",
     "name": "See it. Say it. Remember it.",
     "lead": "1,000+ words in 20 languages, 48 visual mind maps & adaptive A1-C2 level test.",
-    "overview": "Set a daily goal. Learn with pictures, match pairs or practise spelling, then revisit mistakes and saved words. Enjoy a new animated home screen and optional sound effects.",
+    "overview": "A new look and five new ways to practise: listening, word builder, 60-second sprint, map lessons and due reviews. See your streak, weekly results and badges on the Progress page. Mind maps are easier to read on phones. Add a word-of-the-day widget, turn on a daily reminder, and import up to 120 words from a file.",
     "screens": "Screenshots",
     "pictures": "Picture play",
     "match_pairs": "Match pairs",
@@ -27,7 +27,12 @@ const locales = {
     "start_lesson": "Start lesson",
     "end_lesson": "End lesson",
     "word_of_the_day_title": "Word of the Day",
-    "nav_explore": "Explore"
+    "nav_explore": "Explore",
+    "drill_build": "Word builder",
+    "drill_sprint": "60-second sprint",
+    "nav_progress": "Progress",
+    "my_words_tab": "My words",
+    "all_20_translations_title": "Translations in All 20 Languages"
   },
   "vi": {
     "label": "Tiếng Việt",
@@ -37,7 +42,7 @@ const locales = {
     "language": "Ngôn ngữ giao diện ứng dụng",
     "name": "Nhìn hình. Đọc từ. Nhớ lâu.",
     "lead": "Hơn 1.000 từ × 20 ngôn ngữ, 48 sơ đồ tư duy minh họa & bài test trình độ A1-C2.",
-    "overview": "Đặt mục tiêu mỗi ngày. Học qua tranh, ghép cặp, luyện viết rồi ôn lại từ sai và từ đã lưu. Trang chủ mới có hoạt ảnh và hiệu ứng âm thanh có thể tắt.",
+    "overview": "Giao diện mới và năm kiểu luyện tập mới: nghe hiểu, ghép chữ, 60 giây nước rút, luyện theo sơ đồ và ôn từ đến hạn. Trang Tiến độ cho thấy chuỗi ngày học, kết quả tuần và huy hiệu. Sơ đồ dễ đọc hơn trên điện thoại. Có tiện ích từ của ngày, nhắc học hằng ngày tự bật và nhập tới 120 từ từ tệp.",
     "screens": "Giao diện",
     "pictures": "Học qua tranh",
     "match_pairs": "Ghép cặp",
@@ -57,7 +62,12 @@ const locales = {
     "start_lesson": "Bắt đầu",
     "end_lesson": "Kết thúc",
     "word_of_the_day_title": "Từ của ngày",
-    "nav_explore": "Khám phá"
+    "nav_explore": "Khám phá",
+    "drill_build": "Ghép chữ",
+    "drill_sprint": "60 giây nước rút",
+    "nav_progress": "Tiến độ",
+    "my_words_tab": "Từ của tôi",
+    "all_20_translations_title": "Bản dịch đủ 20 Thứ Tiếng"
   },
   "es-419": {
     "label": "Español",
@@ -67,7 +77,7 @@ const locales = {
     "language": "Idioma de la aplicación",
     "name": "Mira. Pronuncia. Recuerda.",
     "lead": "1.000+ palabras en 20 idiomas, 48 mapas mentales visuales y test nivel A1-C2.",
-    "overview": "Fija una meta diaria, aprende con imágenes, empareja palabras y practica la escritura. Repasa errores y favoritos. Nuevo inicio animado y sonidos opcionales.",
+    "overview": "Nuevo diseño y cinco formas nuevas de practicar: escuchar, formar palabras, sprint de 60 segundos, lecciones por mapa y repasos pendientes. Mira tu racha, tus resultados de la semana y tus insignias en Progreso. Los mapas se leen mejor en el teléfono. Agrega el widget con la palabra del día, activa un recordatorio diario e importa hasta 120 palabras desde un archivo.",
     "screens": "Capturas",
     "pictures": "Imágenes",
     "match_pairs": "Emparejar",
@@ -87,7 +97,12 @@ const locales = {
     "start_lesson": "Empezar",
     "end_lesson": "Terminar",
     "word_of_the_day_title": "Palabra del día",
-    "nav_explore": "Explorar"
+    "nav_explore": "Explorar",
+    "drill_build": "Formar palabras",
+    "drill_sprint": "Sprint de 60 segundos",
+    "nav_progress": "Progreso",
+    "my_words_tab": "Mis palabras",
+    "all_20_translations_title": "Traducción a los 20 idiomas"
   },
   "pt-BR": {
     "label": "Português",
@@ -97,7 +112,7 @@ const locales = {
     "language": "Idioma do aplicativo",
     "name": "Veja. Pronuncie. Lembre.",
     "lead": "1.000+ palavras em 20 idiomas, 48 mapas mentais visuais e teste nível A1-C2.",
-    "overview": "Defina uma meta diária. Aprenda com imagens, forme pares, pratique a escrita e reveja erros e palavras salvas. Nova tela inicial animada e sons opcionais.",
+    "overview": "Novo visual e cinco novas formas de praticar: escuta, montar palavras, desafio de 60 segundos, lições por mapa e revisões do dia. Veja sua ofensiva, os resultados da semana e as medalhas em Progresso. Os mapas ficaram mais fáceis de ler no celular. Adicione o widget com a palavra do dia, ative um lembrete diário e importe até 120 palavras de um arquivo.",
     "screens": "Telas",
     "pictures": "Imagens",
     "match_pairs": "Formar pares",
@@ -117,7 +132,12 @@ const locales = {
     "start_lesson": "Começar",
     "end_lesson": "Terminar",
     "word_of_the_day_title": "Palavra do dia",
-    "nav_explore": "Explorar"
+    "nav_explore": "Explorar",
+    "drill_build": "Montar palavras",
+    "drill_sprint": "Desafio de 60 segundos",
+    "nav_progress": "Progresso",
+    "my_words_tab": "Minhas palavras",
+    "all_20_translations_title": "Tradução nos 20 idiomas"
   },
   "hi-IN": {
     "label": "हिन्दी",
@@ -127,7 +147,7 @@ const locales = {
     "language": "ऐप की भाषा",
     "name": "देखें। बोलें। याद रखें।",
     "lead": "20 भाषाओं में 1,000+ शब्द, 48 सचित्र माइंड मैप और स्मार्ट A1-C2 स्तर परीक्षण।",
-    "overview": "रोज़ का लक्ष्य चुनें। चित्रों, जोड़ियों और वर्तनी से सीखें, गलतियाँ सुधारें और सहेजे शब्द दोहराएँ। नई होम स्क्रीन में एनीमेशन और वैकल्पिक ध्वनि है।",
+    "overview": "नया रूप और अभ्यास के पाँच नए तरीके: सुनना, शब्द बनाना, 60 सेकंड की दौड़, मैप वाला पाठ और समय पर दोहराव। प्रगति पेज पर अपनी स्ट्रीक, हफ़्ते के नतीजे और बैज देखें। फ़ोन पर माइंड मैप पढ़ना अब आसान है। आज के शब्द वाला विजेट जोड़ें, रोज़ का रिमाइंडर चालू करें और फ़ाइल से 120 तक शब्द आयात करें।",
     "screens": "स्क्रीनशॉट",
     "pictures": "चित्रों से सीखें",
     "match_pairs": "जोड़ी मिलाएँ",
@@ -147,7 +167,12 @@ const locales = {
     "start_lesson": "शुरू करें",
     "end_lesson": "पाठ समाप्त करें",
     "word_of_the_day_title": "आज का शब्द",
-    "nav_explore": "खोजें"
+    "nav_explore": "खोजें",
+    "drill_build": "शब्द बनाएँ",
+    "drill_sprint": "60 सेकंड की दौड़",
+    "nav_progress": "प्रगति",
+    "my_words_tab": "मेरे शब्द",
+    "all_20_translations_title": "सभी 20 भाषाओं में अनुवाद"
   },
   "id": {
     "label": "Bahasa Indonesia",
@@ -157,7 +182,7 @@ const locales = {
     "language": "Bahasa Aplikasi",
     "name": "Lihat. Ucapkan. Ingat.",
     "lead": "1.000+ kata dalam 20 bahasa, 48 peta pikiran visual & tes level adaptif A1-C2.",
-    "overview": "Tetapkan target harian. Belajar dengan gambar, pasangan kata dan ejaan. Ulangi kesalahan serta kata tersimpan. Beranda baru dengan animasi dan suara opsional.",
+    "overview": "Tampilan baru dan lima cara latihan baru: menyimak, susun kata, adu cepat 60 detik, pelajaran per peta, dan ulangan terjadwal. Lihat runtun, hasil mingguan, dan lencana di halaman Kemajuan. Peta kini lebih mudah dibaca di ponsel. Tambahkan widget kata hari ini, aktifkan pengingat harian, dan impor hingga 120 kata dari file.",
     "screens": "Tangkapan layar",
     "pictures": "Gambar",
     "match_pairs": "Pasangkan",
@@ -177,7 +202,12 @@ const locales = {
     "start_lesson": "Mulai",
     "end_lesson": "Selesai",
     "word_of_the_day_title": "Kata Hari Ini",
-    "nav_explore": "Jelajah"
+    "nav_explore": "Jelajah",
+    "drill_build": "Susun kata",
+    "drill_sprint": "Adu cepat 60 detik",
+    "nav_progress": "Kemajuan",
+    "my_words_tab": "Kata saya",
+    "all_20_translations_title": "Terjemahan Lengkap 20 Bahasa"
   },
   "ru-RU": {
     "label": "Русский",
@@ -187,7 +217,7 @@ const locales = {
     "language": "Язык интерфейса",
     "name": "Смотри. Произноси. Запоминай.",
     "lead": "1000+ слов на 20 языках, 48 визуальных ментальных карт и адаптивный тест A1-C2.",
-    "overview": "Задайте цель на день. Учитесь по картинкам, находите пары, тренируйте правописание и повторяйте ошибки и сохранённые слова. Новый главный экран с анимацией и звуками, которые можно отключить.",
+    "overview": "Новый дизайн и пять новых видов практики: аудирование, сборка слов, спринт на 60 секунд, уроки по карте и повторение в срок. Серия дней, итоги недели и награды собраны на странице «Прогресс». Карты удобнее читать на телефоне. Добавьте виджет со словом дня, включите ежедневное напоминание и загрузите до 120 слов из файла.",
     "screens": "Снимки экрана",
     "pictures": "Картинки",
     "match_pairs": "Найти пары",
@@ -207,7 +237,12 @@ const locales = {
     "start_lesson": "Начать",
     "end_lesson": "Завершить",
     "word_of_the_day_title": "Слово дня",
-    "nav_explore": "Обзор"
+    "nav_explore": "Обзор",
+    "drill_build": "Собери слово",
+    "drill_sprint": "Спринт 60 секунд",
+    "nav_progress": "Прогресс",
+    "my_words_tab": "Мои слова",
+    "all_20_translations_title": "Перевод на все 20 языков"
   },
   "ar": {
     "label": "العربية",
@@ -217,7 +252,7 @@ const locales = {
     "language": "لغة واجهة التطبيق",
     "name": "شاهد. انطق. تذكّر.",
     "lead": "أكثر من 1000 مفردة بـ 20 لغة، 48 خريطة ذهنية مصورة واختبار ذكي للمستوى A1-C2.",
-    "overview": "حدّد هدفك اليومي وتعلّم بالصور ومطابقة الكلمات والإملاء. راجع أخطاءك والكلمات المحفوظة. شاشة رئيسية جديدة مع رسوم متحركة وأصوات اختيارية.",
+    "overview": "تصميم جديد وخمس طرق جديدة للتدرّب: الاستماع، وتركيب الكلمة، وسباق 60 ثانية، ودروس الخريطة، والمراجعة في موعدها. شاهد سلسلة أيامك ونتائج الأسبوع والأوسمة في صفحة التقدّم. أصبحت الخرائط أسهل قراءةً على الهاتف. أضف أداة كلمة اليوم، وفعّل التذكير اليومي، واستورد حتى 120 كلمة من ملف.",
     "screens": "لقطات الشاشة",
     "pictures": "تعلّم بالصور",
     "match_pairs": "طابق الأزواج",
@@ -237,7 +272,12 @@ const locales = {
     "start_lesson": "ابدأ الدرس",
     "end_lesson": "إنهاء الدرس",
     "word_of_the_day_title": "كلمة اليوم",
-    "nav_explore": "استكشاف"
+    "nav_explore": "استكشاف",
+    "drill_build": "تركيب الكلمة",
+    "drill_sprint": "سباق 60 ثانية",
+    "nav_progress": "التقدّم",
+    "my_words_tab": "كلماتي",
+    "all_20_translations_title": "الترجمة إلى 20 لغة كاملة"
   },
   "fr-FR": {
     "label": "Français",
@@ -247,7 +287,7 @@ const locales = {
     "language": "Langue de l'application",
     "name": "Regardez. Dites. Retenez.",
     "lead": "1 000+ mots en 20 langues, 48 cartes mentales illustrées et test adaptatif A1-C2",
-    "overview": "Fixez un objectif quotidien. Apprenez en images, formez des paires et travaillez votre orthographe. Revoyez vos erreurs et favoris. Nouvel accueil animé avec sons facultatifs.",
+    "overview": "Nouveau design et cinq nouvelles façons de pratiquer : écoute, lettres à assembler, sprint de 60 secondes, leçons par carte et révisions du jour. Suivez votre série, vos résultats de la semaine et vos badges sur la page Progrès. Les cartes se lisent mieux sur téléphone. Ajoutez le widget du mot du jour, activez un rappel quotidien et importez jusqu’à 120 mots depuis un fichier.",
     "screens": "Captures d’écran",
     "pictures": "En images",
     "match_pairs": "Par paires",
@@ -267,7 +307,12 @@ const locales = {
     "start_lesson": "Commencer",
     "end_lesson": "Terminer",
     "word_of_the_day_title": "Mot du jour",
-    "nav_explore": "Explorer"
+    "nav_explore": "Explorer",
+    "drill_build": "Former les mots",
+    "drill_sprint": "Sprint de 60 secondes",
+    "nav_progress": "Progrès",
+    "my_words_tab": "Mes mots",
+    "all_20_translations_title": "Traduction dans les 20 langues"
   },
   "de-DE": {
     "label": "Deutsch",
@@ -277,7 +322,7 @@ const locales = {
     "language": "App-Sprache",
     "name": "Sehen. Sprechen. Behalten.",
     "lead": "1.000+ Vokabeln in 20 Sprachen, 48 Mindmaps & adaptiver A1-C2 Einstufungstest.",
-    "overview": "Setze ein Tagesziel. Lerne mit Bildern, bilde Wortpaare und übe die Schreibweise. Wiederhole Fehler und gespeicherte Wörter. Neue Startseite mit Animationen und optionalen Klängen.",
+    "overview": "Neues Design und fünf neue Übungsarten: Hören, Wörter bauen, 60-Sekunden-Sprint, Lektionen zur Mindmap und fällige Wörter. Deine Serie, Wochenergebnisse und Abzeichen findest du unter Fortschritt. Mindmaps sind auf dem Handy besser lesbar. Füge das Widget mit dem Wort des Tages hinzu, schalte eine tägliche Erinnerung ein und importiere bis zu 120 Wörter aus einer Datei.",
     "screens": "Bildschirmfotos",
     "pictures": "Bilderrätsel",
     "match_pairs": "Wortpaare",
@@ -297,7 +342,12 @@ const locales = {
     "start_lesson": "Los geht’s",
     "end_lesson": "Beenden",
     "word_of_the_day_title": "Wort des Tages",
-    "nav_explore": "Entdecken"
+    "nav_explore": "Entdecken",
+    "drill_build": "Wörter bauen",
+    "drill_sprint": "60-Sekunden-Sprint",
+    "nav_progress": "Fortschritt",
+    "my_words_tab": "Meine Wörter",
+    "all_20_translations_title": "Alle 20 Übersetzungen"
   },
   "ja-JP": {
     "label": "日本語",
@@ -307,7 +357,7 @@ const locales = {
     "language": "アプリ表示言語",
     "name": "見て、話して、覚えよう。",
     "lead": "20言語1,000語以上収録！48種のイラスト付きマインドマップ単語帳＆A1〜C2診断テスト。",
-    "overview": "毎日の目標を決め、絵やペア探し、つづりで練習。間違えた単語や保存した単語を復習できます。新しいホーム画面にはアニメーションとオフにできる効果音を追加しました。",
+    "overview": "デザインを一新し、練習方法を5つ追加しました。リスニング、文字並べ、60秒スプリント、マップ別レッスン、期限の来た単語の復習です。「進み具合」では連続日数、週の結果、バッジを確認できます。マップはスマホで読みやすくなりました。今日の単語ウィジェットと毎日のリマインダーを追加し、ファイルから最大120語を読み込めます。",
     "screens": "スクリーンショット",
     "pictures": "絵で学ぶ",
     "match_pairs": "ペア探し",
@@ -327,7 +377,12 @@ const locales = {
     "start_lesson": "始める",
     "end_lesson": "終了する",
     "word_of_the_day_title": "今日の単語",
-    "nav_explore": "探索"
+    "nav_explore": "探索",
+    "drill_build": "文字を並べる",
+    "drill_sprint": "60秒スプリント",
+    "nav_progress": "進み具合",
+    "my_words_tab": "マイ単語",
+    "all_20_translations_title": "全20言語の翻訳一覧"
   },
   "ko-KR": {
     "label": "한국어",
@@ -337,7 +392,7 @@ const locales = {
     "language": "앱 인터페이스 언어",
     "name": "보고, 말하고, 기억해요.",
     "lead": "20개 언어 1,000+ 어휘, 48개 일러스트 마인드맵 단어장 및 A1-C2 맞춤형 레벨 테스트.",
-    "overview": "매일 목표를 정하고 그림, 짝 맞추기, 철자 연습으로 공부하세요. 오답과 저장한 단어도 복습할 수 있어요. 새 홈 화면에 애니메이션과 선택 가능한 효과음을 추가했어요.",
+    "overview": "새로운 디자인과 다섯 가지 연습을 추가했습니다. 듣기, 글자 맞추기, 60초 스피드 퀴즈, 맵별 수업, 복습할 단어입니다. 진행 상황에서 연속 일수, 주간 결과, 배지를 확인하세요. 휴대전화에서 마인드맵을 읽기 쉬워졌습니다. 오늘의 단어 위젯을 추가하고, 매일 알림을 켜고, 파일에서 단어를 최대 120개까지 가져오세요.",
     "screens": "화면 미리보기",
     "pictures": "그림 학습",
     "match_pairs": "짝 맞추기",
@@ -357,7 +412,12 @@ const locales = {
     "start_lesson": "시작하기",
     "end_lesson": "수업 종료",
     "word_of_the_day_title": "오늘의 단어",
-    "nav_explore": "탐색"
+    "nav_explore": "탐색",
+    "drill_build": "글자 맞추기",
+    "drill_sprint": "60초 스피드 퀴즈",
+    "nav_progress": "진행 상황",
+    "my_words_tab": "내 단어",
+    "all_20_translations_title": "20개 언어 전체 번역"
   },
   "zh-CN": {
     "label": "简体中文",
@@ -367,7 +427,7 @@ const locales = {
     "language": "应用界面语言",
     "name": "看图，跟读，记住单词。",
     "lead": "收录20种语言1000+核心词汇、48张配图思维导图与CEFR A1-C2智能水平测试。",
-    "overview": "设定每日目标，练习看图识词、词义配对和拼写，复习错词和收藏。全新首页加入动画和可关闭的音效。",
+    "overview": "全新界面，新增五种练习：听力、拼字母、60秒冲刺、按导图练习和到期复习。在“进度”页查看连续天数、每周成绩和徽章。手机上的导图更易读。可添加每日单词小组件，开启每日提醒，并从文件导入最多120个单词。",
     "screens": "应用截图",
     "pictures": "看图识词",
     "match_pairs": "词义配对",
@@ -387,7 +447,12 @@ const locales = {
     "start_lesson": "开始学习",
     "end_lesson": "结束课程",
     "word_of_the_day_title": "每日一词",
-    "nav_explore": "探索"
+    "nav_explore": "探索",
+    "drill_build": "拼字母",
+    "drill_sprint": "60秒冲刺",
+    "nav_progress": "进度",
+    "my_words_tab": "我的单词",
+    "all_20_translations_title": "全部20种语言对照"
   },
   "zh-TW": {
     "label": "繁體中文",
@@ -397,7 +462,7 @@ const locales = {
     "language": "應用介面語言",
     "name": "看圖，跟讀，記住單字。",
     "lead": "收錄20種語言1000+核心單字、48組配圖心智圖與CEFR A1-C2智慧程度測驗。",
-    "overview": "設定每日目標，練習看圖識字、詞義配對和拼字，複習錯題與收藏。全新首頁加入動畫和可關閉的音效。",
+    "overview": "全新介面，新增五種練習：聽力、拼字母、60秒衝刺、依心智圖練習和到期複習。在「進度」頁查看連續天數、每週成績和徽章。手機上的心智圖更好讀。可加入每日單字小工具，開啟每日提醒，並從檔案匯入最多120個單字。",
     "screens": "應用程式畫面",
     "pictures": "看圖識字",
     "match_pairs": "詞義配對",
@@ -417,7 +482,12 @@ const locales = {
     "start_lesson": "開始學習",
     "end_lesson": "結束課程",
     "word_of_the_day_title": "每日一詞",
-    "nav_explore": "探索"
+    "nav_explore": "探索",
+    "drill_build": "拼字母",
+    "drill_sprint": "60秒衝刺",
+    "nav_progress": "進度",
+    "my_words_tab": "我的單字",
+    "all_20_translations_title": "全部20種語言對照"
   },
   "tr-TR": {
     "label": "Türkçe",
@@ -427,7 +497,7 @@ const locales = {
     "language": "Uygulama Dili",
     "name": "Gör. Söyle. Hatırla.",
     "lead": "20 dilde 1.000+ kelime, 48 resimli zihin haritası ve uyarlanabilir A1-C2 testi.",
-    "overview": "Günlük hedef belirle. Resimlerle öğren, eşleştir, yazım çalış ve hatalarını veya kayıtlı kelimeleri tekrarla. Yeni ana ekranda animasyonlar ve isteğe bağlı sesler var.",
+    "overview": "Yeni görünüm ve beş yeni çalışma yolu: dinleme, kelime kurma, 60 saniye yarışı, haritaya göre ders ve zamanı gelen tekrarlar. Serini, haftalık sonuçlarını ve rozetlerini İlerleme sayfasında gör. Haritalar telefonda daha kolay okunur. Günün kelimesi widget’ını ekle, günlük hatırlatmayı aç ve dosyadan 120 kelimeye kadar içe aktar.",
     "screens": "Ekran görüntüleri",
     "pictures": "Resimlerle öğren",
     "match_pairs": "Eşleştir",
@@ -447,7 +517,12 @@ const locales = {
     "start_lesson": "Başla",
     "end_lesson": "Dersi bitir",
     "word_of_the_day_title": "Günün Kelimesi",
-    "nav_explore": "Keşfet"
+    "nav_explore": "Keşfet",
+    "drill_build": "Kelime kurma",
+    "drill_sprint": "60 saniye yarışı",
+    "nav_progress": "İlerleme",
+    "my_words_tab": "Kelimelerim",
+    "all_20_translations_title": "20 Dilin Tamamında Çeviri"
   },
   "th": {
     "label": "ไทย",
@@ -457,7 +532,7 @@ const locales = {
     "language": "ภาษาของแอป",
     "name": "ดูภาพ พูดตาม จดจำ",
     "lead": "คำศัพท์ 1,000+ คำ 20 ภาษา แผนผังความคิดมีภาพ 48 หมวด พร้อมแบบทดสอบระดับ A1-C2",
-    "overview": "ตั้งเป้าหมายรายวัน เรียนด้วยภาพ จับคู่ ฝึกสะกดคำ และทบทวนคำที่ผิดหรือบันทึกไว้ หน้าแรกใหม่พร้อมภาพเคลื่อนไหวและเสียงที่ปิดได้",
+    "overview": "หน้าตาใหม่ พร้อมวิธีฝึกใหม่ 5 แบบ: การฟัง ต่อตัวอักษร แข่ง 60 วินาที บทเรียนตามแผนผัง และทบทวนคำที่ถึงเวลา ดูจำนวนวันต่อเนื่อง ผลประจำสัปดาห์ และเหรียญรางวัลได้ที่หน้าความคืบหน้า แผนผังอ่านง่ายขึ้นบนโทรศัพท์ เพิ่มวิดเจ็ตคำศัพท์ประจำวัน เปิดการเตือนทุกวัน และนำเข้าคำจากไฟล์ได้สูงสุด 120 คำ",
     "screens": "ภาพหน้าจอ",
     "pictures": "เรียนด้วยภาพ",
     "match_pairs": "จับคู่คำ",
@@ -477,7 +552,12 @@ const locales = {
     "start_lesson": "เริ่มเรียน",
     "end_lesson": "จบบทเรียน",
     "word_of_the_day_title": "คำศัพท์ประจำวัน",
-    "nav_explore": "สำรวจ"
+    "nav_explore": "สำรวจ",
+    "drill_build": "ต่อตัวอักษร",
+    "drill_sprint": "แข่ง 60 วินาที",
+    "nav_progress": "ความคืบหน้า",
+    "my_words_tab": "คำของฉัน",
+    "all_20_translations_title": "คำแปลครบทั้ง 20 ภาษา"
   },
   "it-IT": {
     "label": "Italiano",
@@ -487,7 +567,7 @@ const locales = {
     "language": "Lingua dell'app",
     "name": "Guarda. Pronuncia. Ricorda.",
     "lead": "1.000+ parole in 20 lingue, 48 mappe mentali illustrate e test adattivo A1-C2.",
-    "overview": "Scegli un obiettivo giornaliero. Impara con immagini, abbinamenti e ortografia, poi ripassa errori e parole salvate. Nuova schermata animata con suoni facoltativi.",
+    "overview": "Nuovo aspetto e cinque nuovi modi di esercitarsi: ascolto, parole da comporre, sprint di 60 secondi, lezioni per mappa e ripassi in scadenza. Nella pagina Progressi trovi la serie di giorni, i risultati della settimana e le medaglie. Le mappe si leggono meglio sul telefono. Aggiungi il widget con la parola del giorno, attiva un promemoria e importa fino a 120 parole da un file.",
     "screens": "Schermate",
     "pictures": "Immagini",
     "match_pairs": "Abbina",
@@ -507,7 +587,12 @@ const locales = {
     "start_lesson": "Inizia",
     "end_lesson": "Termina",
     "word_of_the_day_title": "Parola del giorno",
-    "nav_explore": "Esplora"
+    "nav_explore": "Esplora",
+    "drill_build": "Componi la parola",
+    "drill_sprint": "Sprint di 60 secondi",
+    "nav_progress": "Progressi",
+    "my_words_tab": "Le mie parole",
+    "all_20_translations_title": "Traduzioni in tutte le 20 lingue"
   },
   "fil": {
     "label": "Filipino",
@@ -517,7 +602,7 @@ const locales = {
     "language": "Wika ng App",
     "name": "Tingnan. Bigkasin. Tandaan.",
     "lead": "1,000+ salita sa 20 wika, 48 may larawang mind map at A1-C2 adaptive level test.",
-    "overview": "Magtakda ng layunin araw-araw. Magsanay sa larawan, pares at pagbaybay, saka balikan ang mga mali at naka-save na salita. May bagong animation at opsyonal na tunog.",
+    "overview": "Bagong itsura at limang bagong paraan ng pagsasanay: pakikinig, pagbuo ng salita, 60 segundong karera, aralin sa bawat mapa at balik-aral sa tamang oras. Makikita sa pahinang Progreso ang sunod-sunod na araw, resulta ng linggo at mga badge. Mas madaling basahin ang mga mapa sa telepono. Idagdag ang widget na salita ng araw, buksan ang paalala araw-araw at mag-import ng hanggang 120 salita mula sa file.",
     "screens": "Mga screenshot",
     "pictures": "Mga larawan",
     "match_pairs": "Pagtambalin",
@@ -537,7 +622,12 @@ const locales = {
     "start_lesson": "Simulan",
     "end_lesson": "Tapusin",
     "word_of_the_day_title": "Salita ng Araw",
-    "nav_explore": "Tuklasin"
+    "nav_explore": "Tuklasin",
+    "drill_build": "Buuin ang salita",
+    "drill_sprint": "60 segundong karera",
+    "nav_progress": "Progreso",
+    "my_words_tab": "Mga salita ko",
+    "all_20_translations_title": "Salin sa Lahat ng 20 Wika"
   },
   "pl-PL": {
     "label": "Polski",
@@ -547,7 +637,7 @@ const locales = {
     "language": "Język aplikacji",
     "name": "Zobacz. Powiedz. Zapamiętaj.",
     "lead": "1000+ słów w 20 językach, 48 ilustrowanych map myśli i adaptacyjny test A1-C2.",
-    "overview": "Ustal cel dnia. Ucz się z obrazkami, łącz pary i ćwicz pisownię, a potem wracaj do błędów i zapisanych słów. Nowy ekran z animacją i opcjonalnymi dźwiękami.",
+    "overview": "Nowy wygląd i pięć nowych ćwiczeń: słuchanie, układanie słów, sprint 60 sekund, lekcje do mapy i powtórki na czas. Serię dni, wyniki tygodnia i odznaki znajdziesz na stronie Postępy. Mapy czyta się łatwiej na telefonie. Dodaj widżet ze słowem dnia, włącz codzienne przypomnienie i zaimportuj do 120 słów z pliku.",
     "screens": "Zrzuty ekranu",
     "pictures": "Obrazki",
     "match_pairs": "Łączenie par",
@@ -567,7 +657,12 @@ const locales = {
     "start_lesson": "Zacznij",
     "end_lesson": "Zakończ",
     "word_of_the_day_title": "Słowo dnia",
-    "nav_explore": "Odkrywaj"
+    "nav_explore": "Odkrywaj",
+    "drill_build": "Układanie słów",
+    "drill_sprint": "Sprint 60 sekund",
+    "nav_progress": "Postępy",
+    "my_words_tab": "Moje słowa",
+    "all_20_translations_title": "Tłumaczenia na 20 języków"
   },
   "nl-NL": {
     "label": "Nederlands",
@@ -577,7 +672,7 @@ const locales = {
     "language": "App-taal",
     "name": "Kijk. Spreek. Onthoud.",
     "lead": "1.000+ woorden in 20 talen, 48 visuele mindmaps & adaptieve A1-C2 niveautest.",
-    "overview": "Stel een dagdoel in. Leer met plaatjes, maak paren en oefen spelling. Herhaal fouten en bewaarde woorden. Nieuw startscherm met animaties en optionele geluiden.",
+    "overview": "Nieuw uiterlijk en vijf nieuwe manieren om te oefenen: luisteren, woorden bouwen, een sprint van 60 seconden, lessen per mindmap en herhalen op tijd. Bekijk je reeks, weekresultaten en badges op de pagina Voortgang. Mindmaps zijn beter leesbaar op je telefoon. Voeg de widget met het woord van de dag toe, zet een dagelijkse herinnering aan en importeer tot 120 woorden uit een bestand.",
     "screens": "Schermafbeeldingen",
     "pictures": "Met plaatjes",
     "match_pairs": "Maak paren",
@@ -597,7 +692,12 @@ const locales = {
     "start_lesson": "Beginnen",
     "end_lesson": "Les afsluiten",
     "word_of_the_day_title": "Woord van de dag",
-    "nav_explore": "Ontdek"
+    "nav_explore": "Ontdek",
+    "drill_build": "Woorden bouwen",
+    "drill_sprint": "Sprint van 60 seconden",
+    "nav_progress": "Voortgang",
+    "my_words_tab": "Mijn woorden",
+    "all_20_translations_title": "Vertaling in alle 20 talen"
   }
 };
 const vocabulary = [
